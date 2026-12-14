@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/pyiron_workflow-${{ version }}.tar.gz
-  sha256: c8d5ab495201e251f98bca68ce76aab5601a4182610094983c9e56a9901db30b
+  sha256: d525c8f897e0cb848c4c904bd219949e6a41fb8032f33828f43dd7fa4e168460
 
 build:
   number: 0
