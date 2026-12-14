@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyiron_workflow
-  version: "0.20.3"
+  version: "0.20.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,24 +10,19 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/pyiron_workflow-${{ version }}.tar.gz
-  sha256: c8d5ab495201e251f98bca68ce76aab5601a4182610094983c9e56a9901db30b
+  sha256: d525c8f897e0cb848c4c904bd219949e6a41fb8032f33828f43dd7fa4e168460
 
 build:
   number: 0
   noarch: python
-  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  script: ${{ PYTHON }} -m pip install . -vv
 
 requirements:
   host:
     - python ${{ python_min }}.*
-    - pip
-    - hatchling ==1.32.4
+    - hatchling ==1.33.0
     - hatch-vcs ==0.5.0
-    - flowrep
-    - pint
-    - pyiron_snippets
-    - semantikon
-    - typeguard
+    - pip
   run:
     - python >=${{ python_min }},<3.15
     - flowrep >=0.6.6,<0.7.0
